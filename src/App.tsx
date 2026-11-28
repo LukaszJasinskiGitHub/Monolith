@@ -19,7 +19,6 @@ const UnitBetaControl = lazy(() => import("../src/components/unit-beta-control")
 const UnitGammaControl = lazy(() => import("../src/components/unit-gamma-control"));
 const UnitEpsilonControl = lazy(() => import("../src/components/unit-epsilon-control"));
 
-
 const App = () => {
   const MissingRoute = () => <Navigate to={{ pathname: RoutesVars.HOME }} replace />;
 
