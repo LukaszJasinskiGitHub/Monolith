@@ -5,6 +5,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { RoutesVars } from "./constants/constRoutes";
 
 import "./App.css";
+
 import NavigationBar from "./components/shared/NavigationBar";
 import ErrorSimulation from "./pages/ErrorSimulation";
 
